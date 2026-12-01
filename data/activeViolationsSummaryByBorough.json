@@ -4,19 +4,19 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1951
+		"y": 1961
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 3164
+		"y": 3178
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1692
+		"y": 1699
 		},
 		 {		
 		"x": "Queens",
-		"y": 2235
+		"y": 2239
 		},
 		 {		
 		"x": "Staten Island",
@@ -30,20 +30,20 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1689
+		"y": 1695
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 1561
-		},
-		 {		
-		"x": "Manhattan",
 		"y": 1564
 		},
 		 {		
+		"x": "Manhattan",
+		"y": 1567
+		},
+		 {		
 		"x": "Queens",
-		"y": 403
+		"y": 405
 		},
 		 {		
 		"x": "Staten Island",
@@ -57,12 +57,12 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1148
+		"y": 1150
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 3049
+		"y": 3077
 		},
 		 {		
 		"x": "Manhattan",
@@ -70,7 +70,7 @@
 		},
 		 {		
 		"x": "Queens",
-		"y": 1426
+		"y": 1431
 		},
 		 {		
 		"x": "Staten Island",
@@ -84,20 +84,20 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 201
+		"y": 202
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 458
+		"y": 463
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 308
+		"y": 311
 		},
 		 {		
 		"x": "Queens",
-		"y": 505
+		"y": 509
 		},
 		 {		
 		"x": "Staten Island",
@@ -111,24 +111,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 5054
+		"y": 5218
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 9484
+		"y": 9820
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 5447
+		"y": 5590
 		},
 		 {		
 		"x": "Queens",
-		"y": 6590
+		"y": 6741
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 669
+		"y": 673
 		} 
 	],
 	"key": "Other"
@@ -138,24 +138,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1304
+		"y": 1310
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 3095
+		"y": 3110
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 803
+		"y": 810
 		},
 		 {		
 		"x": "Queens",
-		"y": 2774
+		"y": 2781
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 587
+		"y": 589
 		}
 	],
 	"key": "Work Without Permit"
