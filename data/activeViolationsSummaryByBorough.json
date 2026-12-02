@@ -4,23 +4,23 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1961
+		"y": 1951
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 3178
+		"y": 3180
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1699
+		"y": 1701
 		},
 		 {		
 		"x": "Queens",
-		"y": 2239
+		"y": 2236
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 443
+		"y": 447
 		} 
 	],
 	"key": "Building Maintenance"
@@ -30,20 +30,20 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1695
+		"y": 1686
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 1564
-		},
-		 {		
-		"x": "Manhattan",
 		"y": 1567
 		},
 		 {		
+		"x": "Manhattan",
+		"y": 1558
+		},
+		 {		
 		"x": "Queens",
-		"y": 405
+		"y": 408
 		},
 		 {		
 		"x": "Staten Island",
@@ -57,20 +57,20 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1150
+		"y": 1147
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 3077
+		"y": 3071
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1310
+		"y": 1305
 		},
 		 {		
 		"x": "Queens",
-		"y": 1431
+		"y": 1434
 		},
 		 {		
 		"x": "Staten Island",
@@ -89,15 +89,15 @@
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 463
+		"y": 461
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 311
+		"y": 310
 		},
 		 {		
 		"x": "Queens",
-		"y": 509
+		"y": 511
 		},
 		 {		
 		"x": "Staten Island",
@@ -111,20 +111,20 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 5218
+		"y": 5221
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 9820
+		"y": 9822
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 5590
+		"y": 5586
 		},
 		 {		
 		"x": "Queens",
-		"y": 6741
+		"y": 6730
 		},
 		 {		
 		"x": "Staten Island",
@@ -138,24 +138,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1310
+		"y": 1307
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 3110
+		"y": 3111
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 810
+		"y": 809
 		},
 		 {		
 		"x": "Queens",
-		"y": 2781
+		"y": 2784
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 589
+		"y": 592
 		}
 	],
 	"key": "Work Without Permit"
