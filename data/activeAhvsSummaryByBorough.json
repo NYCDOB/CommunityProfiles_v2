@@ -8,7 +8,7 @@
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 4
+		"y": 2
 		},
 		 {		
 		"x": "Queens",
@@ -16,7 +16,7 @@
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 17
+		"y": 15
 		},
 		 {		
 		"x": "Bronx",
@@ -30,20 +30,20 @@
 	[
 		{		
 		"x": "Staten Island",
-		"y": 11
+		"y": 10
 		}
 ,
 		 {		
 		"x": "Queens",
-		"y": 40
+		"y": 39
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 63
+		"y": 60
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 152
+		"y": 157
 		},
 		 {		
 		"x": "Bronx",
@@ -57,24 +57,24 @@
 	[
 		{		
 		"x": "Brooklyn",
-		"y": 171
+		"y": 158
 		}
 ,
 		 {		
 		"x": "Queens",
-		"y": 140
+		"y": 135
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 112
+		"y": 109
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 29
+		"y": 30
 		},
 		 {		
 		"x": "Bronx",
-		"y": 103
+		"y": 96
 		} 
 	],
 	"key": "NYC Construction"
@@ -84,12 +84,12 @@
 	[
 		{		
 		"x": "Queens",
-		"y": 32
+		"y": 30
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 48
+		"y": 51
 		},
 		 {		
 		"x": "Staten Island",
@@ -97,7 +97,7 @@
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 452
+		"y": 449
 		},
 		 {		
 		"x": "Bronx",
@@ -111,7 +111,7 @@
 	[
 		{		
 		"x": "Brooklyn",
-		"y": 32
+		"y": 30
 		}
 ,
 		 {		
@@ -120,11 +120,11 @@
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 32
+		"y": 33
 		},
 		 {		
 		"x": "Bronx",
-		"y": 31
+		"y": 29
 		},
 		 {		
 		"x": "Staten Island",
