@@ -4,23 +4,23 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1971
+		"y": 1970
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 3180
+		"y": 3187
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1703
+		"y": 1701
 		},
 		 {		
 		"x": "Queens",
-		"y": 2245
+		"y": 2240
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 440
+		"y": 441
 		} 
 	],
 	"key": "Building Maintenance"
@@ -30,24 +30,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1647
+		"y": 1663
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 1580
+		"y": 1604
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1561
+		"y": 1578
 		},
 		 {		
 		"x": "Queens",
-		"y": 412
+		"y": 419
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 59
+		"y": 65
 		} 
 	],
 	"key": "Elevator Maintenance"
@@ -57,24 +57,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1144
+		"y": 1145
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 2996
+		"y": 2987
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1262
+		"y": 1259
 		},
 		 {		
 		"x": "Queens",
-		"y": 1404
+		"y": 1399
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 309
+		"y": 308
 		} 
 	],
 	"key": "Failure to Comply"
@@ -84,12 +84,12 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 200
+		"y": 198
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 450
+		"y": 449
 		},
 		 {		
 		"x": "Manhattan",
@@ -97,7 +97,7 @@
 		},
 		 {		
 		"x": "Queens",
-		"y": 509
+		"y": 511
 		},
 		 {		
 		"x": "Staten Island",
@@ -111,12 +111,12 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 5270
+		"y": 5258
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 9846
+		"y": 9858
 		},
 		 {		
 		"x": "Manhattan",
@@ -124,11 +124,11 @@
 		},
 		 {		
 		"x": "Queens",
-		"y": 6739
+		"y": 6733
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 680
+		"y": 681
 		} 
 	],
 	"key": "Other"
@@ -138,24 +138,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1296
+		"y": 1294
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 3114
+		"y": 3118
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 820
+		"y": 821
 		},
 		 {		
 		"x": "Queens",
-		"y": 2785
+		"y": 2777
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 585
+		"y": 587
 		}
 	],
 	"key": "Work Without Permit"
