@@ -4,50 +4,23 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 51
+		"y": 1853
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 238
+		"y": 3204
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 267
+		"y": 722
 		},
 		 {		
 		"x": "Queens",
-		"y": 153
+		"y": 2823
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 32
-		} 
-	],
-	"key": "A1"
- },
- {
-	"values": 
-	[
-		{		
-		"x": "Bronx",
-		"y": 1930
-		}
-,
-		 {		
-		"x": "Brooklyn",
-		"y": 3434
-		},
-		 {		
-		"x": "Manhattan",
-		"y": 772
-		},
-		 {		
-		"x": "Queens",
-		"y": 2986
-		},
-		 {		
-		"x": "Staten Island",
-		"y": 2014
+		"y": 1950
 		}
 	],
 	"key": "NB"
