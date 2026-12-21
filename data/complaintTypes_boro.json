@@ -4,23 +4,23 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 0
+		"y": 307
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 0
+		"y": 1492
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 1
+		"y": 898
 		},
 		 {		
 		"x": "Queens",
-		"y": 0
+		"y": 593
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 0
+		"y": 121
 		} 
 	],
 	"key": "After Hours Work"
@@ -30,24 +30,51 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1
+		"y": 4241
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 3
+		"y": 3740
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 0
+		"y": 3649
 		},
 		 {		
 		"x": "Queens",
-		"y": 17
+		"y": 1782
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 1
+		"y": 124
+		} 
+	],
+	"key": "Elevator"
+ },
+ {
+	"values": 
+	[
+		{		
+		"x": "Bronx",
+		"y": 3297
+		}
+,
+		 {		
+		"x": "Brooklyn",
+		"y": 6396
+		},
+		 {		
+		"x": "Manhattan",
+		"y": 1562
+		},
+		 {		
+		"x": "Queens",
+		"y": 14409
+		},
+		 {		
+		"x": "Staten Island",
+		"y": 1682
 		} 
 	],
 	"key": "Illegal Conversion"
@@ -57,24 +84,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 4
+		"y": 17384
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 13
+		"y": 48295
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 7
+		"y": 28403
 		},
 		 {		
 		"x": "Queens",
-		"y": 34
+		"y": 31148
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 3
+		"y": 6119
 		} 
 	],
 	"key": "Other"
@@ -84,24 +111,24 @@
 	[
 		{		
 		"x": "Bronx",
-		"y": 1
+		"y": 1742
 		}
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 26
+		"y": 7160
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 15
+		"y": 638
 		},
 		 {		
 		"x": "Queens",
-		"y": 32
+		"y": 10599
 		},
 		 {		
 		"x": "Staten Island",
-		"y": 5
+		"y": 1332
 		}
 	],
 	"key": "Work Without Permit"
