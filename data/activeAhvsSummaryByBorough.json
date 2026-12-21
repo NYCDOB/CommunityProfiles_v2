@@ -16,11 +16,11 @@
 		},
 		 {		
 		"x": "Queens",
-		"y": 4
+		"y": 3
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 13
+		"y": 9
 		} 
 	],
 	"key": "Emergency Work"
@@ -30,24 +30,24 @@
 	[
 		{		
 		"x": "Staten Island",
-		"y": 10
+		"y": 12
 		}
 ,
 		 {		
 		"x": "Queens",
-		"y": 56
+		"y": 41
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 64
+		"y": 70
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 138
+		"y": 109
 		},
 		 {		
 		"x": "Bronx",
-		"y": 19
+		"y": 17
 		} 
 	],
 	"key": "Minimal Noise"
@@ -57,12 +57,12 @@
 	[
 		{		
 		"x": "Queens",
-		"y": 111
+		"y": 110
 		}
 ,
 		 {		
 		"x": "Manhattan",
-		"y": 102
+		"y": 97
 		},
 		 {		
 		"x": "Staten Island",
@@ -70,11 +70,11 @@
 		},
 		 {		
 		"x": "Brooklyn",
-		"y": 164
+		"y": 151
 		},
 		 {		
 		"x": "Bronx",
-		"y": 92
+		"y": 87
 		} 
 	],
 	"key": "NYC Construction"
@@ -89,7 +89,7 @@
 ,
 		 {		
 		"x": "Brooklyn",
-		"y": 54
+		"y": 65
 		},
 		 {		
 		"x": "Staten Island",
@@ -97,11 +97,11 @@
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 393
+		"y": 363
 		},
 		 {		
 		"x": "Bronx",
-		"y": 5
+		"y": 6
 		} 
 	],
 	"key": "Public Safety"
@@ -111,20 +111,20 @@
 	[
 		{		
 		"x": "Brooklyn",
-		"y": 37
+		"y": 43
 		}
 ,
 		 {		
 		"x": "Queens",
-		"y": 29
+		"y": 26
 		},
 		 {		
 		"x": "Manhattan",
-		"y": 31
+		"y": 29
 		},
 		 {		
 		"x": "Bronx",
-		"y": 24
+		"y": 30
 		},
 		 {		
 		"x": "Staten Island",
