@@ -1,538 +1,268 @@
 [
  {
-	"count": 2510,
-	"communityBoard": "111",
-	"After Hours Work": 63,
-	"Elevator": 340,
-	"Illegal Conversion": 113,
-	"Other": 1941,
-	"Work Without Permit": 53
- },
- {
-	"count": 3351,
-	"communityBoard": "317",
-	"After Hours Work": 60,
-	"Elevator": 447,
-	"Illegal Conversion": 412,
-	"Other": 2084,
-	"Work Without Permit": 348
- },
- {
-	"count": 3594,
-	"communityBoard": "305",
-	"After Hours Work": 40,
-	"Elevator": 299,
-	"Illegal Conversion": 625,
-	"Other": 2324,
-	"Work Without Permit": 306
- },
- {
-	"count": 2912,
-	"communityBoard": "411",
-	"After Hours Work": 43,
-	"Elevator": 12,
-	"Illegal Conversion": 483,
-	"Other": 1621,
-	"Work Without Permit": 753
- },
- {
-	"count": 2861,
-	"communityBoard": "209",
-	"After Hours Work": 41,
-	"Elevator": 449,
-	"Illegal Conversion": 466,
-	"Other": 1746,
-	"Work Without Permit": 159
- },
- {
-	"count": 3211,
-	"communityBoard": "503",
-	"After Hours Work": 24,
-	"Elevator": 5,
-	"Illegal Conversion": 590,
-	"Other": 2107,
-	"Work Without Permit": 485
- },
- {
-	"count": 2695,
-	"communityBoard": "106",
-	"After Hours Work": 110,
-	"Elevator": 240,
-	"Illegal Conversion": 148,
-	"Other": 2162,
-	"Work Without Permit": 35
- },
- {
-	"count": 2982,
-	"communityBoard": "310",
-	"After Hours Work": 70,
-	"Elevator": 139,
-	"Illegal Conversion": 526,
-	"Other": 1758,
-	"Work Without Permit": 489
- },
- {
-	"count": 8717,
-	"communityBoard": "410",
-	"After Hours Work": 25,
-	"Elevator": 12,
-	"Illegal Conversion": 4628,
-	"Other": 2685,
-	"Work Without Permit": 1367
- },
- {
-	"count": 3133,
-	"communityBoard": "308",
-	"After Hours Work": 92,
-	"Elevator": 169,
-	"Illegal Conversion": 166,
-	"Other": 2492,
-	"Work Without Permit": 214
- },
- {
-	"count": 980,
-	"communityBoard": "202",
-	"After Hours Work": 9,
-	"Elevator": 184,
-	"Illegal Conversion": 114,
-	"Other": 649,
-	"Work Without Permit": 24
- },
- {
-	"count": 2838,
-	"communityBoard": "204",
-	"After Hours Work": 35,
-	"Elevator": 602,
-	"Illegal Conversion": 192,
-	"Other": 1936,
-	"Work Without Permit": 73
- },
- {
-	"count": 3355,
-	"communityBoard": "107",
-	"After Hours Work": 86,
-	"Elevator": 388,
-	"Illegal Conversion": 164,
-	"Other": 2678,
-	"Work Without Permit": 39
- },
- {
-	"count": 1943,
-	"communityBoard": "406",
-	"After Hours Work": 25,
-	"Elevator": 204,
-	"Illegal Conversion": 176,
-	"Other": 1232,
-	"Work Without Permit": 306
- },
- {
-	"count": 5820,
-	"communityBoard": "301",
-	"After Hours Work": 212,
-	"Elevator": 280,
-	"Illegal Conversion": 296,
-	"Other": 4709,
-	"Work Without Permit": 323
- },
- {
-	"count": 5395,
-	"communityBoard": "303",
-	"After Hours Work": 92,
-	"Elevator": 232,
-	"Illegal Conversion": 306,
-	"Other": 4441,
-	"Work Without Permit": 324
- },
- {
-	"count": 2987,
-	"communityBoard": "309",
-	"After Hours Work": 96,
-	"Elevator": 311,
-	"Illegal Conversion": 171,
-	"Other": 2063,
-	"Work Without Permit": 346
- },
- {
-	"count": 2653,
-	"communityBoard": "205",
-	"After Hours Work": 23,
-	"Elevator": 570,
-	"Illegal Conversion": 195,
-	"Other": 1790,
-	"Work Without Permit": 75
- },
- {
-	"count": 2798,
-	"communityBoard": "207",
-	"After Hours Work": 41,
-	"Elevator": 490,
-	"Illegal Conversion": 239,
-	"Other": 1925,
-	"Work Without Permit": 103
- },
- {
-	"count": 6402,
-	"communityBoard": "312",
-	"After Hours Work": 93,
-	"Elevator": 136,
-	"Illegal Conversion": 499,
-	"Other": 4735,
-	"Work Without Permit": 939
- },
- {
-	"count": 4911,
-	"communityBoard": "405",
-	"After Hours Work": 73,
-	"Elevator": 15,
-	"Illegal Conversion": 875,
-	"Other": 2729,
-	"Work Without Permit": 1219
- },
- {
-	"count": 2894,
-	"communityBoard": "104",
-	"After Hours Work": 80,
-	"Elevator": 259,
-	"Illegal Conversion": 132,
-	"Other": 2378,
-	"Work Without Permit": 45
- },
- {
-	"count": 2237,
-	"communityBoard": "404",
-	"After Hours Work": 18,
-	"Elevator": 173,
-	"Illegal Conversion": 467,
-	"Other": 1349,
-	"Work Without Permit": 230
- },
- {
-	"count": 3595,
-	"communityBoard": "306",
-	"After Hours Work": 155,
-	"Elevator": 82,
-	"Illegal Conversion": 128,
-	"Other": 2971,
-	"Work Without Permit": 259
- },
- {
-	"count": 6364,
-	"communityBoard": "412",
-	"After Hours Work": 39,
-	"Elevator": 256,
-	"Illegal Conversion": 1662,
-	"Other": 3244,
-	"Work Without Permit": 1163
- },
- {
-	"count": 4417,
-	"communityBoard": "413",
-	"After Hours Work": 17,
-	"Elevator": 24,
-	"Illegal Conversion": 1128,
-	"Other": 2264,
-	"Work Without Permit": 984
- },
- {
-	"count": 2769,
-	"communityBoard": "502",
-	"After Hours Work": 48,
-	"Elevator": 22,
-	"Illegal Conversion": 516,
-	"Other": 1814,
-	"Work Without Permit": 369
- },
- {
-	"count": 4883,
-	"communityBoard": "315",
-	"After Hours Work": 77,
-	"Elevator": 188,
-	"Illegal Conversion": 434,
-	"Other": 3293,
-	"Work Without Permit": 891
- },
- {
-	"count": 2819,
-	"communityBoard": "402",
-	"After Hours Work": 77,
-	"Elevator": 149,
-	"Illegal Conversion": 295,
-	"Other": 1948,
-	"Work Without Permit": 350
- },
- {
-	"count": 3436,
-	"communityBoard": "307",
-	"After Hours Work": 75,
-	"Elevator": 64,
-	"Illegal Conversion": 459,
-	"Other": 2491,
-	"Work Without Permit": 347
- },
- {
-	"count": 1736,
-	"communityBoard": "203",
-	"After Hours Work": 20,
-	"Elevator": 345,
-	"Illegal Conversion": 126,
-	"Other": 1212,
-	"Work Without Permit": 33
- },
- {
-	"count": 3429,
-	"communityBoard": "108",
-	"After Hours Work": 121,
-	"Elevator": 277,
-	"Illegal Conversion": 101,
-	"Other": 2864,
-	"Work Without Permit": 66
- },
- {
-	"count": 2810,
-	"communityBoard": "403",
-	"After Hours Work": 27,
-	"Elevator": 130,
-	"Illegal Conversion": 581,
-	"Other": 1654,
-	"Work Without Permit": 418
- },
- {
-	"count": 3476,
-	"communityBoard": "102",
-	"After Hours Work": 102,
-	"Elevator": 112,
-	"Illegal Conversion": 120,
-	"Other": 3026,
-	"Work Without Permit": 116
- },
- {
-	"count": 4206,
-	"communityBoard": "409",
-	"After Hours Work": 28,
-	"Elevator": 65,
-	"Illegal Conversion": 1293,
-	"Other": 1987,
-	"Work Without Permit": 833
- },
- {
-	"count": 3707,
-	"communityBoard": "314",
-	"After Hours Work": 50,
-	"Elevator": 520,
-	"Illegal Conversion": 244,
-	"Other": 2362,
-	"Work Without Permit": 531
- },
- {
-	"count": 3078,
-	"communityBoard": "112",
-	"After Hours Work": 57,
-	"Elevator": 563,
-	"Illegal Conversion": 196,
-	"Other": 2237,
-	"Work Without Permit": 25
- },
- {
-	"count": 3114,
-	"communityBoard": "304",
-	"After Hours Work": 71,
-	"Elevator": 95,
-	"Illegal Conversion": 311,
-	"Other": 2477,
-	"Work Without Permit": 160
- },
- {
-	"count": 1966,
-	"communityBoard": "206",
-	"After Hours Work": 20,
-	"Elevator": 295,
-	"Illegal Conversion": 201,
-	"Other": 1398,
-	"Work Without Permit": 52
- },
- {
-	"count": 3292,
-	"communityBoard": "318",
-	"After Hours Work": 38,
-	"Elevator": 124,
-	"Illegal Conversion": 603,
-	"Other": 1855,
-	"Work Without Permit": 672
- },
- {
-	"count": 1669,
-	"communityBoard": "208",
-	"After Hours Work": 43,
-	"Elevator": 295,
-	"Illegal Conversion": 68,
-	"Other": 1113,
-	"Work Without Permit": 150
- },
- {
-	"count": 2013,
-	"communityBoard": "109",
-	"After Hours Work": 30,
-	"Elevator": 344,
-	"Illegal Conversion": 112,
-	"Other": 1488,
-	"Work Without Permit": 39
- },
- {
-	"count": 3383,
-	"communityBoard": "105",
-	"After Hours Work": 60,
-	"Elevator": 299,
-	"Illegal Conversion": 114,
-	"Other": 2806,
-	"Work Without Permit": 104
- },
- {
-	"count": 3698,
-	"communityBoard": "408",
-	"After Hours Work": 48,
-	"Elevator": 125,
-	"Illegal Conversion": 549,
-	"Other": 2142,
-	"Work Without Permit": 834
- },
- {
-	"count": 3090,
-	"communityBoard": "212",
-	"After Hours Work": 27,
-	"Elevator": 259,
-	"Illegal Conversion": 653,
-	"Other": 1898,
-	"Work Without Permit": 253
- },
- {
-	"count": 4640,
-	"communityBoard": "311",
-	"After Hours Work": 77,
-	"Elevator": 89,
-	"Illegal Conversion": 759,
-	"Other": 3085,
-	"Work Without Permit": 630
- },
- {
-	"count": 3577,
-	"communityBoard": "103",
-	"After Hours Work": 74,
-	"Elevator": 216,
-	"Illegal Conversion": 214,
-	"Other": 3042,
-	"Work Without Permit": 31
- },
- {
-	"count": 1739,
-	"communityBoard": "201",
-	"After Hours Work": 8,
-	"Elevator": 340,
-	"Illegal Conversion": 102,
-	"Other": 1205,
-	"Work Without Permit": 84
- },
- {
-	"count": 1944,
-	"communityBoard": "316",
-	"After Hours Work": 27,
-	"Elevator": 153,
-	"Illegal Conversion": 167,
-	"Other": 1482,
-	"Work Without Permit": 115
- },
- {
-	"count": 2202,
-	"communityBoard": "414",
-	"After Hours Work": 32,
-	"Elevator": 190,
-	"Illegal Conversion": 265,
-	"Other": 1378,
-	"Work Without Permit": 337
- },
- {
-	"count": 3455,
-	"communityBoard": "501",
-	"After Hours Work": 50,
-	"Elevator": 95,
-	"Illegal Conversion": 573,
-	"Other": 2248,
-	"Work Without Permit": 489
- },
- {
-	"count": 7075,
-	"communityBoard": "407",
-	"After Hours Work": 61,
-	"Elevator": 267,
-	"Illegal Conversion": 1297,
-	"Other": 4143,
-	"Work Without Permit": 1307
- },
- {
-	"count": 2471,
-	"communityBoard": "211",
-	"After Hours Work": 19,
-	"Elevator": 282,
-	"Illegal Conversion": 423,
-	"Other": 1436,
-	"Work Without Permit": 311
- },
- {
-	"count": 4190,
-	"communityBoard": "401",
-	"After Hours Work": 80,
-	"Elevator": 169,
-	"Illegal Conversion": 523,
-	"Other": 2926,
-	"Work Without Permit": 492
- },
- {
-	"count": 2811,
-	"communityBoard": "110",
-	"After Hours Work": 46,
-	"Elevator": 477,
-	"Illegal Conversion": 140,
-	"Other": 2109,
-	"Work Without Permit": 39
- },
- {
-	"count": 3546,
-	"communityBoard": "302",
-	"After Hours Work": 140,
-	"Elevator": 231,
-	"Illegal Conversion": 102,
-	"Other": 2932,
-	"Work Without Permit": 141
- },
- {
-	"count": 2258,
+	"count": 0,
 	"communityBoard": "101",
-	"After Hours Work": 79,
-	"Elevator": 123,
-	"Illegal Conversion": 38,
-	"Other": 1956,
-	"Work Without Permit": 62
- },
- {
-	"count": 2374,
-	"communityBoard": "210",
-	"After Hours Work": 24,
-	"Elevator": 94,
-	"Illegal Conversion": 563,
-	"Other": 1246,
-	"Work Without Permit": 447
- },
- {
-	"count": 1701,
-	"communityBoard": "313",
-	"After Hours Work": 23,
-	"Elevator": 202,
-	"Illegal Conversion": 206,
-	"Other": 1104,
-	"Work Without Permit": 166
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
  },
  {
 	"count": 1,
+	"communityBoard": "102",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 1,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 3,
+	"communityBoard": "103",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 3
+ },
+ {
+	"count": 1,
+	"communityBoard": "104",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 1
+ },
+ {
+	"count": 0,
+	"communityBoard": "105",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "106",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 2,
+	"communityBoard": "107",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 2
+ },
+ {
+	"count": 0,
+	"communityBoard": "108",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "109",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "110",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "111",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "112",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "164",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "201",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "202",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "203",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "204",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "205",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "206",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "207",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "208",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "209",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "210",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "211",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "212",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "226",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
 	"communityBoard": "227",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "228",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 1,
+	"communityBoard": "301",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 1
+ },
+ {
+	"count": 1,
+	"communityBoard": "302",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
@@ -541,7 +271,151 @@
  },
  {
 	"count": 0,
-	"communityBoard": "480",
+	"communityBoard": "303",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "304",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "305",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 1,
+	"communityBoard": "306",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 1
+ },
+ {
+	"count": 0,
+	"communityBoard": "307",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "308",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "309",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "310",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "311",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "312",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 1,
+	"communityBoard": "313",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 1,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "314",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "315",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "316",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "317",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "318",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "355",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
@@ -558,57 +432,147 @@
 	"Work Without Permit": 0
  },
  {
-	"count": 6,
-	"communityBoard": "228",
+	"count": 0,
+	"communityBoard": "401",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 6,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
-	"count": 6,
-	"communityBoard": "355",
+	"count": 0,
+	"communityBoard": "402",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 6,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
-	"count": 9,
-	"communityBoard": "164",
+	"count": 0,
+	"communityBoard": "403",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 9,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
-	"count": 77,
-	"communityBoard": "481",
+	"count": 0,
+	"communityBoard": "404",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 77,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "405",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "406",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "407",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
 	"count": 1,
-	"communityBoard": "484",
+	"communityBoard": "408",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 1,
+	"Other": 0,
+	"Work Without Permit": 1
+ },
+ {
+	"count": 0,
+	"communityBoard": "409",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
-	"count": 8,
-	"communityBoard": "595",
+	"count": 0,
+	"communityBoard": "410",
 	"After Hours Work": 0,
-	"Elevator": 1,
+	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 7,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 2,
+	"communityBoard": "411",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 2,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "412",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "413",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "414",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "480",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "481",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
@@ -621,17 +585,53 @@
 	"Work Without Permit": 0
  },
  {
-	"count": 3,
-	"communityBoard": "226",
+	"count": 0,
+	"communityBoard": "483",
 	"After Hours Work": 0,
-	"Elevator": 1,
+	"Elevator": 0,
 	"Illegal Conversion": 0,
-	"Other": 2,
+	"Other": 0,
 	"Work Without Permit": 0
  },
  {
 	"count": 0,
-	"communityBoard": "483",
+	"communityBoard": "484",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "501",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "502",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "503",
+	"After Hours Work": 0,
+	"Elevator": 0,
+	"Illegal Conversion": 0,
+	"Other": 0,
+	"Work Without Permit": 0
+ },
+ {
+	"count": 0,
+	"communityBoard": "595",
 	"After Hours Work": 0,
 	"Elevator": 0,
 	"Illegal Conversion": 0,
